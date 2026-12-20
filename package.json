@@ -3,7 +3,7 @@
   "version": "2.0.0-alpha.2",
   "description": "A standalone Feishu gateway for Claude Agent SDK and compatible model gateways",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "https://github.com/ketchupz1999/feishu-agent-gateway.git"
